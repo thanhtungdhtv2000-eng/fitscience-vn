@@ -1,0 +1,28 @@
+{
+  "app": "FitScience VN",
+  "version": "2026-12",
+  "updated_at": "2026-12",
+  "exercises_url": "/data/exercises.json",
+  "nutrition_url": "/data/nutrition.json",
+  "changelog": [
+    {
+      "version": "2026-12",
+      "date": "2026-12-01",
+      "summary": "Bản phát hành dữ liệu khoa học Tháng 12/2026",
+      "items": [
+        "22 bài tập chuẩn phì đại cơ (Hypertrophy) kèm bằng chứng Stretch-Mediated Hypertrophy & PubMed citations.",
+        "18 công thức món ăn Việt Nam giàu đạm (30-46g Protein) với quy đổi USDA & Viện Dinh dưỡng Quốc gia.",
+        "Tối ưu thời gian nghỉ giữa hiệp 120-180s cho bài compound nặng và 75-90s cho bài cô lập."
+      ]
+    },
+    {
+      "version": "2026-11",
+      "date": "2026-11-01",
+      "summary": "Cập nhật nền tảng dữ liệu Tháng 11/2026",
+      "items": [
+        "Chuẩn hóa schema JSON với các trường bắt buộc scientific_note, source_url, updated_at.",
+        "Tích hợp ngưỡng Leucine mục tiêu cho từng bữa ăn chính."
+      ]
+    }
+  ]
+}

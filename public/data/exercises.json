@@ -1,0 +1,575 @@
+{
+  "version": "2026-12",
+  "updated_at": "2026-12",
+  "changelog": [
+    {
+      "version": "2026-12",
+      "date": "2026-12-01",
+      "highlights": [
+        "Cập nhật 22 bài tập cốt lõi tối ưu phì đại cơ theo nguyên lý Stretch-Mediated Hypertrophy.",
+        "Bổ sung ghi chú độ sâu biên độ chuyển động (ROM) và nghỉ giữa hiệp 2-3 phút cho bài compound."
+      ]
+    },
+    {
+      "version": "2026-11",
+      "date": "2026-11-01",
+      "highlights": [
+        "Thêm khuyến nghị kỹ thuật kiểm soát pha hạ tạ (eccentric 2-3 giây) cho nhóm cơ ngực và đùi sau.",
+        "Chuẩn hóa nguồn trích dẫn PubMed & ISSN cho toàn bộ thư viện."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "barbell-bench-press",
+      "name": "Đẩy ngực ngang với thanh đòn",
+      "name_en": "Barbell Flat Bench Press",
+      "category": "push",
+      "primary_muscles": ["Ngực giữa (Pectoralis Major)"],
+      "secondary_muscles": ["Vai trước", "Tay sau"],
+      "equipment": "Thanh đòn & Ghế phẳng",
+      "difficulty": "intermediate",
+      "default_sets": 4,
+      "rep_range": "6-8",
+      "rest_seconds": 150,
+      "cues": [
+        "Ép chặt hai xương bả vai xuống ghế và hơi ưỡn ngực tự nhiên (arch nhẹ).",
+        "Hạ thanh đòn có kiểm soát trong 2-3 giây chạm nhẹ vùng dưới ngực, khuỷu tay tạo góc 45°-60° so với thân.",
+        "Đạp chân chắc xuống sàn (leg drive) để giữ ổn định toàn thân khi đẩy lên."
+      ],
+      "common_mistakes": [
+        "Mở khuỷu tay ngang 90° gây áp lực lên khớp vai trước.",
+        "Nảy thanh đòn khỏi ngực làm giảm lực căng cơ học (mechanical tension).",
+        "Nhấc mông khỏi ghế khi đẩy mức tạ nặng."
+      ],
+      "scientific_note": "Nghiên cứu EMG và siêu âm cơ cho thấy Bench Press ngang kích hoạt toàn diện sợi cơ ức-sườn của ngực lớn; nghỉ 2-3 phút giữa các hiệp nặng giúp duy trì tổng volume cao hơn so với nghỉ 60 giây.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/26605807/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "incline-dumbbell-press",
+      "name": "Đẩy ngực trên với tạ đơn",
+      "name_en": "Incline Dumbbell Press (30°)",
+      "category": "push",
+      "primary_muscles": ["Ngực trên (Clavicular Head)"],
+      "secondary_muscles": ["Vai trước", "Tay sau"],
+      "equipment": "Tạ đơn & Ghế dốc 30°",
+      "difficulty": "beginner",
+      "default_sets": 3,
+      "rep_range": "8-12",
+      "rest_seconds": 120,
+      "cues": [
+        "Chỉnh độ dốc ghế khoảng 30° (không quá 45° để tránh vai trước gánh quá nhiều).",
+        "Hạ tạ sâu hết biên độ an toàn để kéo giãn tối đa cơ ngực trên.",
+        "Đẩy lên theo quỹ đạo hơi hội tụ vào trong nhưng không đập hai quả tạ vào nhau."
+      ],
+      "common_mistakes": [
+        "Để ghế dốc 45°-60° khiến bài tập biến thành đẩy vai trước.",
+        "Hạ tạ quá nông, bỏ mất vùng giãn cơ giá trị nhất."
+      ],
+      "scientific_note": "Chaves et al. (2020) chứng minh góc ghế 30° tối ưu hóa sự phát triển đầu đòn của cơ ngực trên vượt trội so với ghế phẳng mà không gây quá tải vai trước như góc 45°.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/32569128/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "cable-chest-fly",
+      "name": "Ép ngực với cáp chéo",
+      "name_en": "Seated / Standing Cable Chest Fly",
+      "category": "push",
+      "primary_muscles": ["Ngực lớn (Pectoralis Major)"],
+      "secondary_muscles": ["Vai trước"],
+      "equipment": "Máy kéo cáp đôi",
+      "difficulty": "beginner",
+      "default_sets": 3,
+      "rep_range": "10-15",
+      "rest_seconds": 90,
+      "cues": [
+        "Cố định độ cong nhẹ của khuỷu tay xuyên suốt chuyển động như đang ôm một thân cây lớn.",
+        "Mở tay chậm rãi đến khi cảm nhận cơ ngực căng giãn tối đa ở điểm sau cùng.",
+        "Ép hai cùi chỏ (không chỉ cổ tay) về gần nhau ở phía trước ngực."
+      ],
+      "common_mistakes": [
+        "Gập duỗi khuỷu tay liên tục biến động tác ép ngực thành đẩy cáp.",
+        "Dùng đà người lao về phía trước với mức tạ quá nặng."
+      ],
+      "scientific_note": "Khác với tạ đơn mất lực căng ở đỉnh động tác, cáp tạo kháng lực liên tục suốt cung khép ngang (horizontal adduction) và cho phép tải nặng tại vị trí giãn cơ tối ưu.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36199287/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "overhead-dumbbell-press",
+      "name": "Đẩy vai ngồi với tạ đơn",
+      "name_en": "Seated Dumbbell Overhead Press",
+      "category": "push",
+      "primary_muscles": ["Vai trước (Anterior Deltoid)", "Vai giữa"],
+      "secondary_muscles": ["Tay sau", "Cơ thang trên"],
+      "equipment": "Tạ đơn & Ghế tựa 75°-80°",
+      "difficulty": "beginner",
+      "default_sets": 3,
+      "rep_range": "8-10",
+      "rest_seconds": 120,
+      "cues": [
+        "Đặt ghế tựa hơi nghiêng 75°-80° và giữ khuỷu tay nằm trong mặt phẳng xương bả vai (~30° về trước).",
+        "Hạ tạ xuống ngang tai, giữ cẳng tay thẳng đứng vuông góc với sàn.",
+        "Đẩy thẳng lên cao mà không khóa cứng khớp khuỷu tay đột ngột."
+      ],
+      "common_mistakes": [
+        "Ưỡn lưng dưới quá mức tách khỏi đệm ghế.",
+        "Banh khuỷu tay hoàn toàn ra ngang gây kẹt khớp vai (shoulder impingement)."
+      ],
+      "scientific_note": "Đẩy vai trong mặt phẳng xương bả vai (scapular plane) giảm áp lực lên gân chóp xoay trong khi vẫn đạt mức kích hoạt tối đa cơ delta trước và giữa.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/23096062/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "cable-lateral-raise",
+      "name": "Dang vai giữa với cáp thấp",
+      "name_en": "Single-Arm Cable Lateral Raise",
+      "category": "push",
+      "primary_muscles": ["Vai giữa (Lateral Deltoid)"],
+      "secondary_muscles": ["Cơ trên gai (Supraspinatus)"],
+      "equipment": "Máy kéo cáp đơn",
+      "difficulty": "beginner",
+      "default_sets": 4,
+      "rep_range": "12-15",
+      "rest_seconds": 75,
+      "cues": [
+        "Chỉnh ròng rọc ngang mức cổ tay hoặc hông để có lực căng mạnh ngay từ vị trí tay khép sát thân.",
+        "Đưa cánh tay ra ngang theo hướng hơi chếch 15°-20° về phía trước.",
+        "Nghĩ đến việc đẩy nắm tay ra xa bức tường thay vì nhún cầu vai lên."
+      ],
+      "common_mistakes": [
+        "Nhún cơ cầu vai (upper traps) quá nhiều khi nâng tạ.",
+        "Vung thân người lấy đà thay vì cô lập khớp vai."
+      ],
+      "scientific_note": "Đặt ròng rọc ngang cổ tay tạo mô-men xoắn cực đại ở pha giãn cơ của vai giữa, phù hợp với cơ chế Stretch-Mediated Hypertrophy được chứng minh gần đây.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/37015016/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "overhead-cable-tricep-extension",
+      "name": "Duỗi tay sau qua đầu với cáp",
+      "name_en": "Overhead Cable Tricep Extension",
+      "category": "push",
+      "primary_muscles": ["Đầu dài tay sau (Long Head Triceps)"],
+      "secondary_muscles": ["Đầu ngoài & đầu trong tay sau"],
+      "equipment": "Máy cáp & Dây thừng",
+      "difficulty": "beginner",
+      "default_sets": 3,
+      "rep_range": "10-14",
+      "rest_seconds": 90,
+      "cues": [
+        "Cố định cánh tay đưa cao qua đầu để kéo giãn hoàn toàn đầu dài cơ tam đầu.",
+        "Chỉ chuyển động khớp khuỷu tay, hạ sâu hết mức trước khi duỗi thẳng dứt khoát.",
+        "Giữ thân người hơi đổ về trước và gồng nhẹ core để ổn định."
+      ],
+      "common_mistakes": [
+        "Để khuỷu tay loe quá rộng sang hai bên.",
+        "Kéo cả vai và lưng theo dây cáp."
+      ],
+      "scientific_note": "Maeo et al. (2023) phát hiện duỗi tay sau qua đầu giúp tăng phì đại tổng thể cơ tam đầu nhiều hơn tới 40% so với bài đẩy cáp cánh tay khép sát thân nhờ kéo giãn đầu dài.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/35819335/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "tricep-cable-pushdown",
+      "name": "Đẩy cáp tay sau thanh thẳng/V-bar",
+      "name_en": "Tricep Cable Pushdown",
+      "category": "push",
+      "primary_muscles": ["Đầu ngoài & đầu trong tay sau"],
+      "secondary_muscles": ["Đầu dài tay sau"],
+      "equipment": "Máy cáp & Thanh V-bar",
+      "difficulty": "beginner",
+      "default_sets": 3,
+      "rep_range": "10-12",
+      "rest_seconds": 90,
+      "cues": [
+        "Ép sát cùi chỏ cạnh sườn và giữ yên vị trí cánh tay trên.",
+        "Hạ lên đến khi cẳng tay chạm gần bắp tay trước để tối ưu biên độ.",
+        "Duỗi thẳng hoàn toàn ở đáy và giữ 0.5 giây cảm nhận siết cơ."
+      ],
+      "common_mistakes": [
+        "Dùng trọng lượng cơ thể đè lên thanh đẩy.",
+        "Nhấc khuỷu tay di chuyển lên xuống liên tục."
+      ],
+      "scientific_note": "Kết hợp Pushdown (kháng lực mạnh ở vị trí co rút đầu ngoài/trong) với Overhead Extension (vị trí giãn đầu dài) mang lại sự phát triển đồng đều cả 3 đầu cơ tay sau.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/35819335/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "weighted-pull-up",
+      "name": "Kéo xà đơn rộng vừa (hoặc trợ lực)",
+      "name_en": "Pull-Up / Assisted Pull-Up",
+      "category": "pull",
+      "primary_muscles": ["Cơ xô (Latissimus Dorsi)"],
+      "secondary_muscles": ["Tay trước", "Cơ tròn lớn", "Lưng giữa"],
+      "equipment": "Xà đơn / Máy trợ lực",
+      "difficulty": "intermediate",
+      "default_sets": 4,
+      "rep_range": "6-10",
+      "rest_seconds": 150,
+      "cues": [
+        "Nắm rộng hơn vai một chút (~1.2-1.5 lần vai), khởi đầu bằng cách hạ xương bả vai xuống.",
+        "Kéo ngực hướng về thanh xà, dẫn động bằng cùi chỏ kéo xuống túi quần.",
+        "Hạ chậm 2-3 giây về tư thế treo duỗi thẳng hoàn toàn (dead hang) ở cuối mỗi rep."
+      ],
+      "common_mistakes": [
+        "Đá chân lắc người (kipping) để kéo cằm qua xà.",
+        "Chỉ hạ nửa chừng không duỗi hết cơ xô ở đáy."
+      ],
+      "scientific_note": "Kéo xà với độ rộng tay vừa (1.2-1.5x vai) tạo biên độ chuyển động dài hơn và giảm căng thẳng khớp vai so với nắm quá rộng, đồng thời kích hoạt cơ xô tối ưu.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/24662157/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "lat-pulldown",
+      "name": "Kéo xô cáp từ trên xuống",
+      "name_en": "Neutral / Medium-Grip Lat Pulldown",
+      "category": "pull",
+      "primary_muscles": ["Cơ xô (Latissimus Dorsi)"],
+      "secondary_muscles": ["Tay trước", "Cơ trám", "Vai sau"],
+      "equipment": "Máy kéo xô cáp",
+      "difficulty": "beginner",
+      "default_sets": 3,
+      "rep_range": "8-12",
+      "rest_seconds": 120,
+      "cues": [
+        "Cố định đùi chắc chắn dưới đệm mút, hơi ngả thân sau khoảng 10°-15°.",
+        "Kéo thanh về ngang xương đòn, giữ cùi chỏ hướng thẳng xuống dưới.",
+        "Kiểm soát thanh đi lên đến khi vai hơi nhấc lên để kéo giãn tối đa cơ xô."
+      ],
+      "common_mistakes": [
+        "Ngả người ra sau 45° biến bài tập thành chèo ngang.",
+        "Kéo thanh ra sau cổ gây chấn thương khớp vai."
+      ],
+      "scientific_note": "Andersen et al. (2014) chứng minh độ rộng nắm vừa (medium grip) kéo trước ngực cho mức tạ tối ưu hơn và kích hoạt cơ xô không kém nắm siêu rộng trong khi an toàn hơn hẳn cho vai.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/24662157/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "chest-supported-row",
+      "name": "Chèo lưng tựa ngực (Máy hoặc Tạ đơn)",
+      "name_en": "Chest-Supported Machine / DB Row",
+      "category": "pull",
+      "primary_muscles": ["Lưng giữa (Rhomboids & Mid Traps)"],
+      "secondary_muscles": ["Cơ xô", "Vai sau", "Tay trước"],
+      "equipment": "Máy chèo tựa ngực / Ghế dốc & Tạ đơn",
+      "difficulty": "beginner",
+      "default_sets": 4,
+      "rep_range": "8-12",
+      "rest_seconds": 120,
+      "cues": [
+        "Áp chặt ngực vào đệm đỡ để loại bỏ áp lực lên cột sống thắt lưng.",
+        "Mở rộng xương bả vai về trước ở điểm cuối pha hạ (protraction) để giãn hết lưng giữa.",
+        "Kéo cùi chỏ ra sau ngang thân, ép chặt hai xương bả vai lại với nhau."
+      ],
+      "common_mistakes": [
+        "Nhấc ngực khỏi đệm khi kéo mức tạ nặng.",
+        "Co rút cổ và nhún vai quá mức về phía tai."
+      ],
+      "scientific_note": "Biến thể tựa ngực giúp giảm mệt mỏi hệ thần kinh trung ương và cơ dựng sống thắt lưng, từ đó gia tăng tỷ lệ kích thích phì đại trên mệt mỏi (Stimulus-to-Fatigue Ratio).",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/31230110/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "seated-cable-row",
+      "name": "Chèo cáp ngồi tay nắm hẹp",
+      "name_en": "Seated Cable Row (Close Neutral Grip)",
+      "category": "pull",
+      "primary_muscles": ["Cơ xô dưới", "Lưng giữa"],
+      "secondary_muscles": ["Tay trước", "Cơ dựng sống"],
+      "equipment": "Máy cáp ngồi & Tay cầm chữ V",
+      "difficulty": "beginner",
+      "default_sets": 3,
+      "rep_range": "10-12",
+      "rest_seconds": 105,
+      "cues": [
+        "Giữ lưng trung lập, kéo tay cầm hướng về phía rốn với khuỷu tay ép sát sườn.",
+        "Thả chậm vai hơi đổ về trước một chút ở pha duỗi để kéo giãn cơ xô tối đa.",
+        "Không giật lưng ra sau theo kiểu đung đưa."
+      ],
+      "common_mistakes": [
+        "Đung đưa thân trên quá mạnh dùng quán tính thay vì cơ lưng.",
+        "Kéo quá cao lên ngực làm giảm tác động vào xô."
+      ],
+      "scientific_note": "Kéo cùi chỏ sát thân trong mặt phẳng dọc (sagittal plane) tối ưu hóa đường lực (line of pull) của các sợi cơ xô vùng thắt lưng-chậu.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/29671950/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "face-pull",
+      "name": "Kéo dây thừng về mặt (Vai sau)",
+      "name_en": "Rope Face Pull",
+      "category": "pull",
+      "primary_muscles": ["Vai sau (Rear Deltoid)", "Cơ xoay ngoài vai"],
+      "secondary_muscles": ["Cơ thang giữa & dưới"],
+      "equipment": "Máy cáp & Dây thừng",
+      "difficulty": "beginner",
+      "default_sets": 3,
+      "rep_range": "15-20",
+      "rest_seconds": 75,
+      "cues": [
+        "Đặt ròng rọc ngang tầm mặt hoặc cao hơn một chút, nắm dây theo kiểu ngón cái hướng về phía bạn.",
+        "Kéo dây về phía trán đồng thời tách hai đầu dây ra ngang và xoay ngoài cẳng tay (tư thế double biceps).",
+        "Giữ 1 giây ở điểm cuối siết chặt vai sau."
+      ],
+      "common_mistakes": [
+        "Chọn tạ quá nặng khiến lưng giữa và cơ thang trên gánh hết.",
+        "Kéo dây về cổ với cùi chỏ cao hơn cổ tay (xoay trong vai)."
+      ],
+      "scientific_note": "Face Pull kết hợp khép xương bả vai và xoay ngoài khớp vai giúp cân bằng lực giữa cơ đẩy và cơ kéo, giảm nguy cơ chấn thương chóp xoay vai ở người tập gym.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/24910950/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "incline-dumbbell-curl",
+      "name": "Cuốn tay trước trên ghế dốc 45°",
+      "name_en": "Incline Dumbbell Bicep Curl",
+      "category": "pull",
+      "primary_muscles": ["Đầu dài tay trước (Long Head Biceps)"],
+      "secondary_muscles": ["Cơ cánh tay (Brachialis)", "Cẳng tay"],
+      "equipment": "Tạ đơn & Ghế dốc 45°",
+      "difficulty": "beginner",
+      "default_sets": 3,
+      "rep_range": "10-14",
+      "rest_seconds": 90,
+      "cues": [
+        "Ngả lưng hoàn toàn lên ghế 45°, để hai cánh tay thả thẳng tự nhiên ra sau thân người.",
+        "Giữ cố định khuỷu tay ở phía sau thân khi cuốn tạ lên, xoay ngửa lòng bàn tay.",
+        "Hạ chậm 2-3 giây đến khi tay duỗi hoàn toàn để tận dụng lực kéo giãn."
+      ],
+      "common_mistakes": [
+        "Đưa khuỷu tay lao về phía trước khi tạ nặng làm mất độ giãn đầu dài.",
+        "Nhấc vai khỏi ghế để vung tạ lên."
+      ],
+      "scientific_note": "Khi vai duỗi ra sau thân (shoulder extension), đầu dài cơ nhị đầu bị kéo giãn qua cả khớp vai và khuỷu tay, kích thích tăng trưởng mạnh hơn ở vị trí chiều dài cơ lớn.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/36996365/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "hammer-curl",
+      "name": "Cuốn tạ đơn kiểu búa",
+      "name_en": "Dumbbell Hammer Curl",
+      "category": "pull",
+      "primary_muscles": ["Cơ cánh tay (Brachialis)", "Cơ cánh tay quay (Brachioradialis)"],
+      "secondary_muscles": ["Tay trước (Biceps)"],
+      "equipment": "Tạ đơn",
+      "difficulty": "beginner",
+      "default_sets": 3,
+      "rep_range": "10-12",
+      "rest_seconds": 75,
+      "cues": [
+        "Giữ lòng bàn tay hướng vào nhau (neutral grip) xuyên suốt cả pha lên và xuống.",
+        "Cố định cùi chỏ cạnh sườn, cuốn dứt khoát và kiểm soát pha hạ.",
+        "Không lắc thân trên để lấy đà."
+      ],
+      "common_mistakes": [
+        "Vung vai ra trước khi cuốn.",
+        "Thả rơi tạ tự do quá nhanh ở pha hạ."
+      ],
+      "scientific_note": "Tư thế nắm trung lập đặt cơ Brachialis và Brachioradialis vào lợi thế cơ học tối ưu, giúp tăng độ dày cánh tay và sức mạnh cẳng tay.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/25264666/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "barbell-back-squat",
+      "name": "Squat với thanh đòn sau vai",
+      "name_en": "High-Bar Barbell Back Squat",
+      "category": "legs",
+      "primary_muscles": ["Đùi trước (Quadriceps)", "Mông (Gluteus Maximus)"],
+      "secondary_muscles": ["Cơ khép đùi", "Cơ lõi (Core)", "Dựng sống"],
+      "equipment": "Thanh đòn & Giá Squat",
+      "difficulty": "intermediate",
+      "default_sets": 4,
+      "rep_range": "6-8",
+      "rest_seconds": 180,
+      "cues": [
+        "Hít sâu vào bụng, gồng chặt toàn bộ vùng core 360° (Valsalva bracing) trước khi hạ xuống.",
+        "Hạ hông và đẩy gối tiến về trước theo hướng mũi chân, xuống ít nhất song song (hoặc sâu hơn nếu cổ chân linh hoạt).",
+        "Đạp đều cả bàn chân (3 điểm: gót, gốc ngón cái, gốc ngón út) đứng lên mạnh mẽ."
+      ],
+      "common_mistakes": [
+        "Hai đầu gối sụp vào trong (knee valgus) khi đứng lên.",
+        "Cong gập lưng dưới quá mức (butt wink nghiêm trọng) hoặc kiễng gót chân."
+      ],
+      "scientific_note": "Kubo et al. (2019) chỉ ra Squat sâu (140° gập gối) giúp tăng kích thước cơ mông và cơ khép lớn gấp đôi so với Squat nông (90°), đồng thời phát triển đùi trước tương đương hoặc tốt hơn.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/31230110/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "romanian-deadlift",
+      "name": "Romanian Deadlift (RDL) với thanh đòn/tạ đơn",
+      "name_en": "Romanian Deadlift (RDL)",
+      "category": "legs",
+      "primary_muscles": ["Đùi sau (Hamstrings)", "Mông (Gluteus Maximus)"],
+      "secondary_muscles": ["Cơ dựng sống", "Cơ khép đùi", "Cẳng tay"],
+      "equipment": "Thanh đòn hoặc Tạ đơn",
+      "difficulty": "intermediate",
+      "default_sets": 4,
+      "rep_range": "8-10",
+      "rest_seconds": 150,
+      "cues": [
+        "Giữ gối hơi chùng cố định (~15°), chủ động đẩy hông thẳng ra phía sau như đóng cửa xe bằng mông.",
+        "Trượt thanh tạ sát dọc đùi và ống chân, dừng lại ngay khi hông không thể lùi thêm (thường ngang giữa ống chân).",
+        "Siết mông đẩy hông tiến về trước để trở về vị trí đứng thẳng."
+      ],
+      "common_mistakes": [
+        "Cố hạ thanh chạm sàn làm cong lưng dưới.",
+        "Gập gối quá nhiều biến động tác thành Squat."
+      ],
+      "scientific_note": "RDL tải lực cơ học cực đại lên đùi sau và mông ở chiều dài cơ kéo giãn, kích thích đồng đều đầu dài cơ nhị đầu đùi và cơ bán màng.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/32058534/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "bulgarian-split-squat",
+      "name": "Squat một chân kiểu Bulgaria",
+      "name_en": "Bulgarian Split Squat",
+      "category": "legs",
+      "primary_muscles": ["Đùi trước (Quadriceps)", "Mông (Glutes)"],
+      "secondary_muscles": ["Cơ ổn định hông (Glute Medius)", "Core"],
+      "equipment": "Tạ đơn & Ghế phẳng",
+      "difficulty": "intermediate",
+      "default_sets": 3,
+      "rep_range": "8-12",
+      "rest_seconds": 120,
+      "cues": [
+        "Đặt mu bàn chân sau lên ghế cao ngang gối, thân hơi đổ về trước 15° nếu ưu tiên mông hoặc thẳng hơn nếu ưu tiên đùi trước.",
+        "Hạ đầu gối sau thẳng xuống gần sàn, giữ trọng tâm dồn 80%-85% ở chân trước.",
+        "Đạp mạnh gót và giữa bàn chân trước đứng dậy ổn định."
+      ],
+      "common_mistakes": [
+        "Đứng quá hẹp trên một đường thẳng khiến mất thăng bằng.",
+        "Dùng chân sau đạp quá nhiều làm giảm tải chân trước."
+      ],
+      "scientific_note": "Bài tập đơn phương (unilateral) giúp khắc phục lệch sức mạnh hai bên chân và đạt kích hoạt cơ mông nhỡ/mông lớn cực cao mà không cần mức tạ đè cột sống lớn.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/27467517/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "leg-press-45",
+      "name": "Đạp đùi máy nghiêng 45°",
+      "name_en": "45° Leg Press",
+      "category": "legs",
+      "primary_muscles": ["Đùi trước (Quadriceps)"],
+      "secondary_muscles": ["Mông", "Cơ khép đùi"],
+      "equipment": "Máy đạp đùi 45°",
+      "difficulty": "beginner",
+      "default_sets": 3,
+      "rep_range": "10-12",
+      "rest_seconds": 120,
+      "cues": [
+        "Đặt bàn chân ở phần thấp-giữa bàn đạp để tối đa hóa góc gập gối cho đùi trước.",
+        "Hạ chậm sâu hết mức mà lưng dưới và mông vẫn dán chặt vào đệm ghế.",
+        "Đạp mạnh lên nhưng không khóa cứng khớp gối ở đỉnh."
+      ],
+      "common_mistakes": [
+        "Nhấc mông và cuộn lưng dưới khỏi đệm khi hạ quá sâu.",
+        "Chỉ hạ nửa biên độ với mức tạ quá sức (ego lifting)."
+      ],
+      "scientific_note": "Độ ổn định cao của Leg Press cho phép người tập đưa cơ đùi trước tới gần ngưỡng thất bại cơ học (RIR 0-1) một cách an toàn với mệt mỏi toàn thân thấp.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/34702418/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "seated-leg-curl",
+      "name": "Gập đùi sau tư thế ngồi",
+      "name_en": "Seated Leg Curl",
+      "category": "legs",
+      "primary_muscles": ["Đùi sau (Hamstrings)"],
+      "secondary_muscles": ["Bắp chân (Gastrocnemius)"],
+      "equipment": "Máy Seated Leg Curl",
+      "difficulty": "beginner",
+      "default_sets": 3,
+      "rep_range": "10-15",
+      "rest_seconds": 90,
+      "cues": [
+        "Chỉnh trục máy thẳng hàng với khớp gối và khóa chặt đệm đè đùi xuống sát chân.",
+        "Hơi đổ người về trước nếu thoải mái để tăng thêm độ căng giãn đùi sau.",
+        "Gập hết biên độ về dưới ghế rồi thả chậm 2-3 giây về vị trí duỗi."
+      ],
+      "common_mistakes": [
+        "Khóa đệm đùi lỏng khiến hông bị nhấc lên khi kéo.",
+        "Thả tạ bật ngược lại quá nhanh không kiểm soát."
+      ],
+      "scientific_note": "Maeo et al. (2021) phát hiện Seated Leg Curl tạo phì đại đùi sau vượt trội đáng kể (+14% so với +9%) so với nằm sấp (Lying Leg Curl) nhờ gập hông 90° giúp kéo giãn cơ đùi sau tối đa.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/33009197/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "leg-extension",
+      "name": "Đá đùi trước trên máy",
+      "name_en": "Seated Leg Extension",
+      "category": "legs",
+      "primary_muscles": ["Cơ thẳng đùi (Rectus Femoris)", "Đùi trước"],
+      "secondary_muscles": [],
+      "equipment": "Máy Leg Extension",
+      "difficulty": "beginner",
+      "default_sets": 3,
+      "rep_range": "12-15",
+      "rest_seconds": 90,
+      "cues": [
+        "Chỉnh tựa lưng hơi ngả nếu máy hỗ trợ để kéo giãn thêm cơ thẳng đùi qua khớp hông.",
+        "Nắm chặt hai tay cầm cạnh ghế để cố định hông, đá dứt khoát lên đỉnh và giữ 0.5 giây.",
+        "Hạ chậm hết biên độ xuống dưới ghế."
+      ],
+      "common_mistakes": [
+        "Vung tạ theo quán tính thay vì kiểm soát lực cơ.",
+        "Để đệm tỳ lên giữa ống chân thay vì ngay trên cổ chân."
+      ],
+      "scientific_note": "Các bài Squat/Leg Press kích hoạt ít cơ thẳng đùi (Rectus Femoris) do gập đồng thời hông và gối; Leg Extension là bài cô lập thiết yếu để phát triển trọn vẹn 4 đầu cơ đùi trước.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/31230110/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "standing-calf-raise",
+      "name": "Nhón bắp chân đứng thẳng gối",
+      "name_en": "Standing Calf Raise (Straight Knee)",
+      "category": "legs",
+      "primary_muscles": ["Bắp chân trên (Gastrocnemius)"],
+      "secondary_muscles": ["Cơ dép (Soleus)"],
+      "equipment": "Máy nhón bắp chân / Bục & Tạ đơn",
+      "difficulty": "beginner",
+      "default_sets": 4,
+      "rep_range": "10-15",
+      "rest_seconds": 75,
+      "cues": [
+        "Giữ gối duỗi thẳng tự nhiên (không khóa gập ngược), hạ gót chân sâu hết mức xuống dưới bục.",
+        "Dừng 1-2 giây ở điểm căng giãn đáy để triệt tiêu đàn hồi của gân Achilles.",
+        "Nhón cao hết cỡ lên gốc ngón chân cái."
+      ],
+      "common_mistakes": [
+        "Nhún nảy liên tục tốc độ cao chỉ dùng độ đàn hồi của gân gót chân.",
+        "Bỏ qua pha hạ sâu ở cuối chuyển động."
+      ],
+      "scientific_note": "Kinoshita et al. (2023) chứng minh nhón bắp chân thẳng gối phát triển cơ Gastrocnemius gấp ~2 lần so với ngồi gập gối, đặc biệt khi tải trọng nhấn mạnh ở pha giãn sâu.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38156065/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "cable-crunch",
+      "name": "Gập bụng quỳ với dây cáp",
+      "name_en": "Kneeling Cable Crunch",
+      "category": "core",
+      "primary_muscles": ["Cơ bụng thẳng (Rectus Abdominis)"],
+      "secondary_muscles": ["Cơ chéo bụng"],
+      "equipment": "Máy cáp & Dây thừng",
+      "difficulty": "beginner",
+      "default_sets": 3,
+      "rep_range": "12-15",
+      "rest_seconds": 75,
+      "cues": [
+        "Giữ cố định dây thừng hai bên thái dương/đỉnh đầu và cố định góc hông không ngồi lùi về gót.",
+        "Cuộn tròn cột sống ngực hướng xương sườn về phía xương chậu (spinal flexion), thở mạnh ra ở đáy.",
+        "Mở rộng lưng trở lại có kiểm soát cho đến khi bụng căng nhẹ."
+      ],
+      "common_mistakes": [
+        "Gập khớp hông (hip hinge) với lưng thẳng đơ khiến cơ gập hông làm hết việc.",
+        "Dùng tay kéo dây xuống thay vì gập cơ bụng."
+      ],
+      "scientific_note": "Cơ bụng phản ứng với Progressive Overload giống mọi nhóm cơ xương khác; Cable Crunch cho phép tăng tiến mức tạ chính xác và tạo gập cột sống có kháng lực tối ưu cho phì đại múi bụng.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/31847006/",
+      "updated_at": "2026-12"
+    }
+  ]
+}

@@ -1,0 +1,496 @@
+{
+  "version": "2026-12",
+  "updated_at": "2026-12",
+  "changelog": [
+    {
+      "version": "2026-12",
+      "date": "2026-12-01",
+      "highlights": [
+        "Bổ sung 18 công thức món ăn Việt Nam giàu đạm (30-46g Protein/bữa), dễ nấu trong 10-20 phút.",
+        "Chuẩn hóa định lượng nguyên liệu sống theo bảng thành phần thực phẩm USDA FoodData Central & Viện Dinh dưỡng Quốc gia."
+      ]
+    },
+    {
+      "version": "2026-11",
+      "date": "2026-11-01",
+      "highlights": [
+        "Cập nhật tỷ lệ Leucine tối ưu (2.5-3g/bữa) giúp tối đa hóa tổng hợp đạm cơ (MPS).",
+        "Thêm tính năng quy đổi khẩu phần tương đương Calo/Protein."
+      ]
+    }
+  ],
+  "meals": [
+    {
+      "id": "breakfast-oats-whey-banana",
+      "name": "Yến mạch ngâm qua đêm Whey & Chuối cau",
+      "meal_type": "breakfast",
+      "prep_time_min": 5,
+      "calories": 435,
+      "protein_g": 34,
+      "carbs_g": 54,
+      "fat_g": 9,
+      "fiber_g": 8,
+      "ingredients": [
+        "50g yến mạch cán dẹt",
+        "1 muỗng (30g) Whey Protein Isolate/Concentrate",
+        "1 quả chuối cau chín (80g)",
+        "150ml sữa tươi không đường tách béo",
+        "10g hạt chia ngâm nở"
+      ],
+      "steps": [
+        "Trộn yến mạch, hạt chia, Whey Protein và sữa tươi không đường trong hũ thủy tinh vào tối hôm trước.",
+        "Đặt ngăn mát tủ lạnh qua đêm (6-8 giờ).",
+        "Sáng hôm sau cắt lát chuối lên trên và thưởng thức ngay."
+      ],
+      "scientific_note": "Sự kết hợp Whey giàu Leucine (hấp thu nhanh) với tinh bột giải phóng chậm beta-glucan từ yến mạch giúp kích hoạt tổng hợp protein cơ bắp (MPS) và ổn định đường huyết suốt buổi sáng.",
+      "source_label": "USDA FoodData Central & ISSN Position Stand",
+      "source_url": "https://fdc.nal.usda.gov/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "breakfast-egg-chicken-toast",
+      "name": "Trứng bác ức gà xé & Bánh mì nguyên cám",
+      "meal_type": "breakfast",
+      "prep_time_min": 10,
+      "calories": 445,
+      "protein_g": 36,
+      "carbs_g": 42,
+      "fat_g": 14,
+      "fiber_g": 6,
+      "ingredients": [
+        "2 quả trứng gà nguyên quả + 2 lòng trắng trứng",
+        "80g ức gà luộc xé sợi",
+        "2 lát bánh mì nguyên cám (70g)",
+        "100g cà chua bi & xà lách",
+        "1/2 thìa cà phê dầu ô liu"
+      ],
+      "steps": [
+        "Đánh tan trứng với chút tiêu xay và hành lá, đảo đều cùng ức gà xé trên chảo chống dính lửa nhỏ.",
+        "Áp chảo sơ bánh mì nguyên cám cho giòn thơm.",
+        "Ăn kèm cà chua bi và xà lách."
+      ],
+      "scientific_note": "Trứng nguyên quả chứa Choline và chất béo bão hòa hợp lý hỗ trợ nội tiết tố, kết hợp thêm lòng trắng và ức gà giúp đạt ngưỡng >35g đạm hoàn chỉnh mà không dư thừa calo.",
+      "source_label": "USDA FoodData Central & Viện Dinh dưỡng Quốc gia",
+      "source_url": "https://viendinhduong.vn/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "breakfast-pho-bo-high-protein",
+      "name": "Phở bò tái ít bánh, tăng thịt nạc",
+      "meal_type": "breakfast",
+      "prep_time_min": 12,
+      "calories": 460,
+      "protein_g": 35,
+      "carbs_g": 55,
+      "fat_g": 10,
+      "fiber_g": 3,
+      "ingredients": [
+        "140g thịt thăn bò thái mỏng",
+        "150g bánh phở tươi (giảm 30% so với tô thường)",
+        "400ml nước dùng xương bò vớt sạch váng mỡ",
+        "Hành tây, hành lá, ngò gai, giá đỗ trụng"
+      ],
+      "steps": [
+        "Chần bánh phở và giá đỗ trong nước sôi, xếp ra tô.",
+        "Xếp thịt bò tái lên trên cùng hành tây thái mỏng.",
+        "Chan nước dùng đun sôi nóng già (đã hớt mỡ), thêm chanh và ớt tươi."
+      ],
+      "scientific_note": "Thịt thăn bò nạc cung cấp lượng Creatine tự nhiên (~4.5g/kg), sắt Heme và Vitamin B12 dồi dào; điều chỉnh lượng bánh phở và vớt váng mỡ giúp món ăn quốc dân Việt Nam chuẩn macro fitness.",
+      "source_label": "Viện Dinh dưỡng Quốc gia & USDA FoodData Central",
+      "source_url": "https://viendinhduong.vn/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "breakfast-egg-avocado-rye",
+      "name": "Trứng luộc lòng đào, Bơ nghiền & Bánh mì đen",
+      "meal_type": "breakfast",
+      "prep_time_min": 10,
+      "calories": 430,
+      "protein_g": 31,
+      "carbs_g": 38,
+      "fat_g": 17,
+      "fiber_g": 9,
+      "ingredients": [
+        "2 quả trứng gà luộc + 120g lòng trắng trứng hấp",
+        "60g quả bơ sáp Đắk Lắk nghiền với chanh muối",
+        "2 lát bánh mì đen nguyên hạt (65g)",
+        "Ít tiêu đen & ớt bột paprika"
+      ],
+      "steps": [
+        "Luộc trứng 7 phút cho lòng đào, tách vỏ và cắt đôi.",
+        "Nghiền bơ với vài giọt nước cốt chanh và muối tiêu, phết đều lên bánh mì đen nướng.",
+        "Xếp trứng và lòng trắng hấp ăn kèm."
+      ],
+      "scientific_note": "Chất béo không bão hòa đơn (MUFA) từ bơ Việt Nam hỗ trợ hấp thu vitamin tan trong dầu (A, D, E, K) từ lòng đỏ trứng và tăng cảm giác no lâu khi giảm mỡ.",
+      "source_label": "USDA FoodData Central",
+      "source_url": "https://fdc.nal.usda.gov/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "lunch-chicken-brown-rice-broccoli",
+      "name": "Ức gà áp chảo tiêu chanh, Cơm gạo lứt & Bông cải xanh",
+      "meal_type": "lunch",
+      "prep_time_min": 18,
+      "calories": 540,
+      "protein_g": 46,
+      "carbs_g": 62,
+      "fat_g": 11,
+      "fiber_g": 7,
+      "ingredients": [
+        "180g ức gà tươi bỏ da",
+        "180g cơm gạo lứt nấu chín (~65g gạo sống)",
+        "150g bông cải xanh luộc/hấp",
+        "1 thìa cà phê dầu ô liu, tỏi băm, tiêu đen, nước cốt chanh"
+      ],
+      "steps": [
+        "Ướp ức gà với muối, tiêu, tỏi băm và chút nước tương trong 10 phút.",
+        "Áp chảo ức gà với 1 thìa cà phê dầu ô liu mỗi mặt 4-5 phút (đậy nắp cho chín mọng, không bị khô).",
+        "Hấp bông cải xanh 4 phút giữ độ giòn, dọn kèm cơm gạo lứt nóng."
+      ],
+      "scientific_note": "Ức gà là nguồn đạm nạc có mật độ protein/calo cao bậc nhất (~31g đạm/100g chín) với hàm lượng Leucine cao; gạo lứt cung cấp Magie và chỉ số đường huyết trung bình giúp duy trì năng lượng trước buổi tập.",
+      "source_label": "USDA FoodData Central",
+      "source_url": "https://fdc.nal.usda.gov/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "lunch-com-tam-lean-pork",
+      "name": "Cơm tấm sườn cốt lết nạc nướng & Trứng ốp la",
+      "meal_type": "lunch",
+      "prep_time_min": 20,
+      "calories": 565,
+      "protein_g": 43,
+      "carbs_g": 64,
+      "fat_g": 14,
+      "fiber_g": 5,
+      "ingredients": [
+        "160g thịt cốt lết heo cắt bỏ viền mỡ",
+        "1 quả trứng gà ốp la không dầu (chảo chống dính)",
+        "190g cơm tấm gạo trắng",
+        "100g đồ chua cà rốt củ cải + dưa leo, cà chua",
+        "1 thìa canh nước mắm tỏi ớt ít đường"
+      ],
+      "steps": [
+        "Ướp cốt lết nạc với sả băm, tỏi, nước mắm, chút dầu hào và mật ong (5g).",
+        "Nướng nồi chiên không dầu ở 190°C trong 12-14 phút (lật giữa chừng).",
+        "Ốp la trứng trên chảo chống dính, ăn kèm cơm tấm và rau dưa."
+      ],
+      "scientific_note": "Thịt thăn/cốt lết heo lọc mỡ có tỷ lệ đạm tương đương ức gà nhưng giàu Vitamin B1 (Thiamine) cần thiết cho chuyển hóa carbohydrate tạo năng lượng ATP.",
+      "source_label": "Viện Dinh dưỡng Quốc gia & USDA",
+      "source_url": "https://viendinhduong.vn/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "lunch-beef-broccoli-rice",
+      "name": "Thịt bò xào bông cải xanh & Cơm trắng",
+      "meal_type": "lunch",
+      "prep_time_min": 15,
+      "calories": 555,
+      "protein_g": 42,
+      "carbs_g": 65,
+      "fat_g": 13,
+      "fiber_g": 6,
+      "ingredients": [
+        "170g thịt thăn/bắp bò thái lát mỏng",
+        "180g bông cải xanh & cà rốt thái lát",
+        "200g cơm trắng nấu chín",
+        "1 thìa cà phê dầu ăn, tỏi băm, 1 thìa cà phê dầu hào"
+      ],
+      "steps": [
+        "Chần sơ bông cải xanh 2 phút trong nước sôi cho xanh giòn.",
+        "Xào nhanh thịt bò với tỏi trên lửa lớn 2 phút rồi trút bông cải vào đảo đều cùng dầu hào 1 phút.",
+        "Tắt bếp ngay để thịt bò mềm ngọt, dùng nóng với cơm trắng."
+      ],
+      "scientific_note": "Vitamin C trong bông cải xanh tăng cường hấp thu sắt không-heme và hỗ trợ tổng hợp collagen, trong khi tinh bột cơm trắng dễ tiêu hóa giúp nạp đầy Glycogen cơ bắp nhanh chóng.",
+      "source_label": "USDA FoodData Central",
+      "source_url": "https://fdc.nal.usda.gov/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "lunch-bun-thit-nuong-lean",
+      "name": "Bún thịt nạc vai nướng nồi chiên & Rau sống",
+      "meal_type": "lunch",
+      "prep_time_min": 20,
+      "calories": 530,
+      "protein_g": 39,
+      "carbs_g": 66,
+      "fat_g": 11,
+      "fiber_g": 6,
+      "ingredients": [
+        "170g thịt nạc vai/thăn heo thái lát mỏng",
+        "200g bún tươi",
+        "120g xà lách, rau thơm, giá đỗ, dưa leo thái sợi",
+        "10g đậu phộng rang giã dập",
+        "Nước mắm chua ngọt pha ít đường"
+      ],
+      "steps": [
+        "Ướp thịt với sả, hành tím, tỏi, nước mắm và tiêu xay.",
+        "Nướng bằng nồi chiên không dầu 195°C trong 10-12 phút để thịt cháy cạnh thơm ngon mà không cần dầu mỡ.",
+        "Xếp rau sống, bún, thịt nướng ra tô, rắc đậu phộng và chan nước mắm."
+      ],
+      "scientific_note": "Nướng khí nóng (air-frying) giảm tới 60%-75% chất béo bão hòa dư thừa so với chiên ngập dầu, giữ trọn hàm lượng axit amin thiết yếu trong bữa ăn truyền thống Việt Nam.",
+      "source_label": "Viện Dinh dưỡng Quốc gia",
+      "source_url": "https://viendinhduong.vn/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "lunch-soba-chicken-sesame",
+      "name": "Mì Soba trộn ức gà áp chảo sốt mè rang nhẹ",
+      "meal_type": "lunch",
+      "prep_time_min": 15,
+      "calories": 545,
+      "protein_g": 44,
+      "carbs_g": 64,
+      "fat_g": 12,
+      "fiber_g": 7,
+      "ingredients": [
+        "170g ức gà áp chảo thái lát",
+        "80g mì Soba kiều mạch khô",
+        "100g dưa leo & cà rốt bào sợi",
+        "1 thìa canh sốt mè rang ít béo pha tương Nhật & giấm táo"
+      ],
+      "steps": [
+        "Luộc mì Soba 4-5 phút rồi xả qua nước lạnh để sợi mì dai mượt.",
+        "Áp chảo ức gà chín mềm và cắt lát vừa ăn.",
+        "Trộn mì, rau củ và sốt mè rang, xếp ức gà lên trên."
+      ],
+      "scientific_note": "Mì kiều mạch (Soba) chứa protein thực vật bổ sung và chất chống oxy hóa Rutin tốt cho tuần hoàn mạch máu, kết hợp ức gà tạo bữa ăn giàu đạm cực kỳ tiện mang đi làm.",
+      "source_label": "USDA FoodData Central",
+      "source_url": "https://fdc.nal.usda.gov/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "dinner-salmon-sweet-potato",
+      "name": "Cá hồi áp chảo, Khoai lang mật & Măng tây",
+      "meal_type": "dinner",
+      "prep_time_min": 18,
+      "calories": 550,
+      "protein_g": 38,
+      "carbs_g": 48,
+      "fat_g": 22,
+      "fiber_g": 7,
+      "ingredients": [
+        "160g phi lê cá hồi tươi",
+        "200g khoai lang mật hấp/nướng",
+        "120g măng tây xanh",
+        "Chanh vàng, tiêu đen, tỏi lát"
+      ],
+      "steps": [
+        "Thấm khô cá hồi, ướp nhẹ muối tiêu; áp chảo mặt da trước 4 phút không cần thêm dầu, lật mặt áp thêm 2 phút.",
+        "Áp chảo nhanh măng tây trên chính phần dầu cá tiết ra trong chảo.",
+        "Dùng kèm khoai lang hấp nóng và vắt nhẹ chanh lên cá."
+      ],
+      "scientific_note": "Cá hồi cung cấp ~2.5g EPA + DHA (Omega-3) giúp giảm viêm cơ sau tập nặng (DOMS) và tăng độ nhạy insulin của tế bào cơ theo các thử nghiệm lâm sàng về dinh dưỡng thể thao.",
+      "source_label": "USDA FoodData Central & PubMed",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/32860558/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "dinner-shrimp-pumpkin",
+      "name": "Tôm sú rim tiêu xanh, Bí đỏ hấp & Cơm gạo lứt",
+      "meal_type": "dinner",
+      "prep_time_min": 15,
+      "calories": 480,
+      "protein_g": 41,
+      "carbs_g": 58,
+      "fat_g": 8,
+      "fiber_g": 7,
+      "ingredients": [
+        "200g tôm sú bóc vỏ bỏ chỉ lưng",
+        "150g bí đỏ hấp chín",
+        "140g cơm gạo lứt",
+        "100g rau cải ngọt luộc",
+        "Tỏi băm, tiêu xanh, 1 thìa cà phê nước mắm"
+      ],
+      "steps": [
+        "Phi thơm tỏi với chút xịt dầu, cho tôm vào đảo nhanh trên lửa lớn cùng nước mắm và tiêu xanh 4 phút.",
+        "Hấp bí đỏ chín mềm và luộc cải ngọt.",
+        "Dọn tất cả ra đĩa theo tỷ lệ 1/2 rau củ, 1/4 đạm, 1/4 tinh bột."
+      ],
+      "scientific_note": "Tôm là nguồn protein cực nạc (gần như 0g chất béo bão hòa), giàu Selen và chất chống oxy hóa Astaxanthin hỗ trợ phục hồi tổn thương oxy hóa sau tập luyện cường độ cao.",
+      "source_label": "USDA FoodData Central & Viện Dinh dưỡng Quốc gia",
+      "source_url": "https://fdc.nal.usda.gov/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "dinner-tofu-minced-pork",
+      "name": "Đậu hũ non sốt thịt nạc bằm & Cơm gạo lứt",
+      "meal_type": "dinner",
+      "prep_time_min": 15,
+      "calories": 495,
+      "protein_g": 38,
+      "carbs_g": 54,
+      "fat_g": 13,
+      "fiber_g": 6,
+      "ingredients": [
+        "130g thịt nạc thăn heo bằm nhỏ",
+        "200g đậu hũ non cắt vuông",
+        "150g cơm gạo lứt",
+        "100g đậu cô ve luộc",
+        "Cà chua bằm, hành lá, chút nước tương"
+      ],
+      "steps": [
+        "Xào săn thịt nạc bằm với hành tím và cà chua bằm, thêm ít nước và nước tương.",
+        "Cho đậu hũ non vào rim nhẹ tay 4 phút cho thấm vị, rắc hành lá tiêu xay.",
+        "Ăn nóng với cơm gạo lứt và đậu cô ve."
+      ],
+      "scientific_note": "Kết hợp protein đậu nành (đầy đủ 9 axit amin thiết yếu) với thịt nạc heo tối ưu chi phí bữa ăn hằng ngày tại Việt Nam mà vẫn đạt đầy đủ tiêu chuẩn phì đại cơ.",
+      "source_label": "Viện Dinh dưỡng Quốc gia",
+      "source_url": "https://viendinhduong.vn/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "dinner-basa-turmeric-foil",
+      "name": "Cá basa nướng giấy bạc nghệ thì là & Khoai lang",
+      "meal_type": "dinner",
+      "prep_time_min": 20,
+      "calories": 505,
+      "protein_g": 37,
+      "carbs_g": 52,
+      "fat_g": 15,
+      "fiber_g": 7,
+      "ingredients": [
+        "200g phi lê cá basa lọc sạch mỡ bụng",
+        "200g khoai lang luộc/hấp",
+        "120g rau muống luộc",
+        "Nghệ tươi giã, thì là, hành tây, gừng sợi"
+      ],
+      "steps": [
+        "Ướp cá basa với nghệ, gừng, chút muối tiêu và bọc cùng hành tây, thì là trong giấy bạc.",
+        "Nướng nồi chiên không dầu 185°C trong 15 phút cho cá thơm lừng.",
+        "Dùng kèm khoai lang và rau muống luộc."
+      ],
+      "scientific_note": "Cá basa phi lê là nguồn đạm thủy sản phổ biến, giá hợp lý ở Việt Nam; nấu chín trong giấy bạc giữ nguyên độ ẩm mà không cần dầu chiên, đồng thời Curcumin từ nghệ hỗ trợ kháng viêm.",
+      "source_label": "Viện Dinh dưỡng Quốc gia & USDA",
+      "source_url": "https://viendinhduong.vn/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "dinner-canh-chua-ca-loc",
+      "name": "Canh chua cá lóc đồng ít đường & Cơm trắng",
+      "meal_type": "dinner",
+      "prep_time_min": 20,
+      "calories": 490,
+      "protein_g": 39,
+      "carbs_g": 62,
+      "fat_g": 8,
+      "fiber_g": 6,
+      "ingredients": [
+        "200g cá lóc đồng cắt khúc",
+        "180g cơm trắng",
+        "150g dọc mùng, đậu bắp, cà chua, giá đỗ, thơm (dứa)",
+        "Nước cốt me chua, rau om, ngò gai, ớt"
+      ],
+      "steps": [
+        "Đun sôi nước cốt me với cà chua và thơm, thả cá lóc vào nấu chín 6 phút.",
+        "Thêm đậu bắp, dọc mùng, giá đỗ, nêm nước mắm (hạn chế đường tinh luyện).",
+        "Rắc rau om ngò gai, dùng nóng với cơm."
+      ],
+      "scientific_note": "Cá lóc đồng rất giàu đạm dễ tiêu hóa và ít chất béo (~1.5-2g fat/100g), kết hợp canh chua giàu kali và nước giúp bù điện giải cực tốt vào bữa tối sau ngày tập đổ mồ hôi nhiều.",
+      "source_label": "Viện Dinh dưỡng Quốc gia",
+      "source_url": "https://viendinhduong.vn/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "dinner-shredded-chicken-salad",
+      "name": "Gỏi ức gà xé phay rau răm & Khoai lang mật",
+      "meal_type": "dinner",
+      "prep_time_min": 15,
+      "calories": 470,
+      "protein_g": 43,
+      "carbs_g": 54,
+      "fat_g": 8,
+      "fiber_g": 8,
+      "ingredients": [
+        "180g ức gà luộc gừng sả xé sợi",
+        "200g khoai lang hấp",
+        "120g bắp cải tím/trắng bào, hành tây ngâm đá, cà rốt, rau răm",
+        "Nước cốt chanh, muối tiêu, chút nước mắm tỏi ớt"
+      ],
+      "steps": [
+        "Luộc ức gà với gừng và muối 12 phút, ngâm nước mát rồi xé sợi.",
+        "Trộn đều gà xé với bắp cải, hành tây giòn, rau răm và nước sốt chanh tỏi ớt.",
+        "Ăn kèm khoai lang mật hấp."
+      ],
+      "scientific_note": "Thể tích thực phẩm lớn (High-Volume Eating) từ rau giòn và chất xơ hòa tan giúp kiểm soát hormone đói Ghrelin cực kỳ hiệu quả trong giai đoạn siết mỡ (Mini-Cut / Fat Loss).",
+      "source_label": "USDA FoodData Central",
+      "source_url": "https://fdc.nal.usda.gov/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "snack-greek-yogurt-chia",
+      "name": "Sữa chua Hy Lạp không đường, Hạt chia & Thanh long",
+      "meal_type": "snack",
+      "prep_time_min": 3,
+      "calories": 260,
+      "protein_g": 22,
+      "carbs_g": 27,
+      "fat_g": 7,
+      "fiber_g": 6,
+      "ingredients": [
+        "180g sữa chua Hy Lạp không đường ít béo",
+        "120g thanh long ruột đỏ/trắng cắt hạt lựu",
+        "10g hạt chia hoặc hạnh nhân lát",
+        "1/2 thìa cà phê mật ong (tùy chọn)"
+      ],
+      "steps": [
+        "Cho sữa chua Hy Lạp ra chén, thêm thanh long tươi và rắc hạt chia/hạnh nhân.",
+        "Trộn đều và dùng làm bữa phụ chiều hoặc trước ngủ 1 giờ."
+      ],
+      "scientific_note": "Sữa chua Hy Lạp giàu Casein (đạm tiêu hóa chậm) kết hợp lợi khuẩn Probiotics; dùng trước ngủ hoặc giữa buổi giúp duy trì cân bằng nitơ dương và hạn chế dị hóa cơ.",
+      "source_label": "USDA FoodData Central & ISSN",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/28642676/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "snack-fresh-spring-rolls",
+      "name": "Gỏi cuốn tôm thịt nạc (3 cuốn) chấm tương đậu nhẹ",
+      "meal_type": "snack",
+      "prep_time_min": 12,
+      "calories": 285,
+      "protein_g": 25,
+      "carbs_g": 34,
+      "fat_g": 5,
+      "fiber_g": 4,
+      "ingredients": [
+        "90g tôm luộc chẻ đôi",
+        "60g thịt nạc thăn luộc thái mỏng",
+        "3 lá bánh tráng mỏng + 60g bún tươi",
+        "Xà lách, hẹ, rau thơm, dưa leo",
+        "Nước mắm chua ngọt hoặc tương đậu pha loãng"
+      ],
+      "steps": [
+        "Nhúng sơ bánh tráng qua nước lọc, trải xà lách, bún, thịt và tôm.",
+        "Cuốn chắc tay cùng lá hẹ, dùng ngay làm bữa ăn nhẹ trước tập 60-90 phút."
+      ],
+      "scientific_note": "Tỷ lệ Carb dễ tiêu hóa và Protein nạc lý tưởng, rất ít chất béo nên làm rỗng dạ dày nhanh — hoàn hảo làm bữa Pre-Workout không gây nặng bụng khi Squat hay Deadlift.",
+      "source_label": "Viện Dinh dưỡng Quốc gia",
+      "source_url": "https://viendinhduong.vn/",
+      "updated_at": "2026-12"
+    },
+    {
+      "id": "snack-whey-peanut-smoothie",
+      "name": "Sinh tố Whey Protein, Bơ đậu phộng & Chuối",
+      "meal_type": "snack",
+      "prep_time_min": 4,
+      "calories": 310,
+      "protein_g": 29,
+      "carbs_g": 31,
+      "fat_g": 8,
+      "fiber_g": 4,
+      "ingredients": [
+        "1 muỗng (30g) Whey Protein",
+        "1 quả chuối vừa (90g)",
+        "10g bơ đậu phộng nguyên chất không đường",
+        "200ml nước lọc lạnh hoặc sữa hạt không đường + đá viên"
+      ],
+      "steps": [
+        "Cho toàn bộ nguyên liệu vào máy xay sinh tố xay mịn trong 30 giây.",
+        "Uống ngay trong vòng 1-2 giờ sau buổi tập."
+      ],
+      "scientific_note": "Dạng lỏng giúp bổ sung nhanh 25-30g protein sinh học cao cùng Kali từ chuối hỗ trợ tái tổng hợp Glycogen và bù điện giải sau buổi tập nặng.",
+      "source_label": "ISSN Position Stand on Nutrient Timing",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/28919842/",
+      "updated_at": "2026-12"
+    }
+  ]
+}
