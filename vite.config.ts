@@ -8,10 +8,10 @@ export default defineConfig({
     VitePWA({
       registerType: 'autoUpdate',
       includeAssets: [
+        'icons/favicon-32.png',
         'icons/apple-touch-icon.png',
         'icons/icon-192.png',
         'icons/icon-512.png',
-        'icons/icon-192.svg',
       ],
       manifest: {
         name: 'FitScience VN - Gym & Dinh dưỡng Khoa học',
@@ -28,13 +28,13 @@ export default defineConfig({
         categories: ['fitness', 'health', 'lifestyle'],
         icons: [
           {
-            src: '/icons/icon-192.png',
+            src: '/icons/icon-192.png?v=2',
             sizes: '192x192',
             type: 'image/png',
             purpose: 'any maskable',
           },
           {
-            src: '/icons/icon-512.png',
+            src: '/icons/icon-512.png?v=2',
             sizes: '512x512',
             type: 'image/png',
             purpose: 'any maskable',

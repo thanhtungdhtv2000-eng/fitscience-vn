@@ -93,52 +93,59 @@ export function DashboardTab({
     <div className="space-y-4">
       {/* Header Bar */}
       <header className="flex items-start justify-between gap-3">
-        <div className="min-w-0 flex-1">
-          <p className="text-xs font-medium text-slate-400">Chào mừng trở lại,</p>
-          {isEditingName ? (
-            <form
-              onSubmit={(e) => {
-                e.preventDefault();
-                commitName();
-              }}
-              className="mt-1 flex items-center gap-1.5"
-            >
-              <input
-                type="text"
-                autoFocus
-                maxLength={32}
-                value={nameDraft}
-                onChange={(e) => setNameDraft(e.target.value)}
-                onBlur={commitName}
-                placeholder="Nhập tên của bạn..."
-                className="h-11 w-full max-w-[190px] rounded-xl bg-[#131824] border border-[#C6F432] px-3 text-base font-extrabold text-white focus:outline-none"
-              />
-              <button
-                type="submit"
-                aria-label="Lưu tên"
-                className="touch-target flex items-center justify-center rounded-xl bg-[#C6F432] text-[#0A0D14]"
+        <div className="flex min-w-0 flex-1 items-center gap-3">
+          <img
+            src="/icons/apple-touch-icon.png?v=2"
+            alt="FitScience VN"
+            className="h-11 w-11 flex-shrink-0 rounded-2xl border border-white/15 object-cover shadow-card"
+          />
+          <div className="min-w-0 flex-1">
+            <p className="text-xs font-medium text-slate-400">Chào mừng trở lại,</p>
+            {isEditingName ? (
+              <form
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  commitName();
+                }}
+                className="mt-1 flex items-center gap-1.5"
               >
-                <Check className="h-4 w-4" strokeWidth={2.8} />
+                <input
+                  type="text"
+                  autoFocus
+                  maxLength={32}
+                  value={nameDraft}
+                  onChange={(e) => setNameDraft(e.target.value)}
+                  onBlur={commitName}
+                  placeholder="Nhập tên của bạn..."
+                  className="h-11 w-full max-w-[175px] rounded-xl bg-[#131824] border border-[#C6F432] px-3 text-base font-extrabold text-white focus:outline-none"
+                />
+                <button
+                  type="submit"
+                  aria-label="Lưu tên"
+                  className="touch-target flex items-center justify-center rounded-xl bg-[#C6F432] text-[#0A0D14]"
+                >
+                  <Check className="h-4 w-4" strokeWidth={2.8} />
+                </button>
+              </form>
+            ) : (
+              <button
+                type="button"
+                onClick={() => {
+                  setNameDraft(userName);
+                  setIsEditingName(true);
+                }}
+                title="Chạm để đổi tên người tập"
+                className="group mt-0.5 inline-flex max-w-full items-center gap-2 rounded-xl py-0.5 pr-2 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C6F432]"
+              >
+                <h1 className="truncate text-xl font-extrabold tracking-tight text-white">
+                  {userName}
+                </h1>
+                <span className="inline-flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-lg bg-white/6 text-slate-400 group-hover:bg-[#C6F432]/20 group-hover:text-[#C6F432] transition-colors">
+                  <Pencil className="h-3.5 w-3.5" />
+                </span>
               </button>
-            </form>
-          ) : (
-            <button
-              type="button"
-              onClick={() => {
-                setNameDraft(userName);
-                setIsEditingName(true);
-              }}
-              title="Chạm để đổi tên người tập"
-              className="group mt-0.5 inline-flex max-w-full items-center gap-2 rounded-xl py-1 pr-2 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C6F432]"
-            >
-              <h1 className="truncate text-2xl font-extrabold tracking-tight text-white">
-                {userName}
-              </h1>
-              <span className="inline-flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-lg bg-white/6 text-slate-400 group-hover:bg-[#C6F432]/20 group-hover:text-[#C6F432] transition-colors">
-                <Pencil className="h-3.5 w-3.5" />
-              </span>
-            </button>
-          )}
+            )}
+          </div>
         </div>
 
         <div className="flex flex-col items-end gap-1.5">

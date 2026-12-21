@@ -4,7 +4,52 @@ import zlib from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const MASTER_PATH = path.join(__dirname, 'icons', 'master-288.b64');
 const ICONS_DIR = path.resolve(__dirname, '..', 'public', 'icons');
+const SRC_SIZE = 288;
+
+function loadMasterRgb() {
+  const b64 = fs.readFileSync(MASTER_PATH, 'utf8').replace(/\s+/g, '');
+  const delta = zlib.inflateSync(Buffer.from(b64, 'base64'));
+  const rgb = Buffer.alloc(delta.length);
+  for (let i = 0; i < delta.length; i++) {
+    const prev = i >= 3 ? rgb[i - 3] : 0;
+    rgb[i] = (delta[i] + prev) & 0xff;
+  }
+  return rgb;
+}
+
+function resizeBilinear(srcRgb, srcSize, dstSize) {
+  const dst = Buffer.alloc(dstSize * dstSize * 3);
+  const scale = (srcSize - 1) / Math.max(1, dstSize - 1);
+
+  for (let y = 0; y < dstSize; y++) {
+    const sy = y * scale;
+    const y0 = Math.floor(sy);
+    const y1 = Math.min(srcSize - 1, y0 + 1);
+    const wy = sy - y0;
+
+    for (let x = 0; x < dstSize; x++) {
+      const sx = x * scale;
+      const x0 = Math.floor(sx);
+      const x1 = Math.min(srcSize - 1, x0 + 1);
+      const wx = sx - x0;
+
+      const p00 = (y0 * srcSize + x0) * 3;
+      const p10 = (y0 * srcSize + x1) * 3;
+      const p01 = (y1 * srcSize + x0) * 3;
+      const p11 = (y1 * srcSize + x1) * 3;
+      const outIdx = (y * dstSize + x) * 3;
+
+      for (let c = 0; c < 3; c++) {
+        const top = srcRgb[p00 + c] * (1 - wx) + srcRgb[p10 + c] * wx;
+        const bot = srcRgb[p01 + c] * (1 - wx) + srcRgb[p11 + c] * wx;
+        dst[outIdx + c] = Math.round(top * (1 - wy) + bot * wy);
+      }
+    }
+  }
+  return dst;
+}
 
 function crc32(buf) {
   let c = 0xffffffff;
@@ -24,75 +69,30 @@ function chunk(type, data) {
   return Buffer.concat([len, t, data, crc]);
 }
 
-function distToSeg(px, py, x1, y1, x2, y2) {
-  const dx = x2 - x1;
-  const dy = y2 - y1;
-  const t = Math.max(0, Math.min(1, ((px - x1) * dx + (py - y1) * dy) / (dx * dx + dy * dy)));
-  return Math.hypot(px - (x1 + t * dx), py - (y1 + t * dy));
+function paeth(a, b, c) {
+  const p = a + b - c;
+  const pa = Math.abs(p - a);
+  const pb = Math.abs(p - b);
+  const pc = Math.abs(p - c);
+  if (pa <= pb && pa <= pc) return a;
+  if (pb <= pc) return b;
+  return c;
 }
 
-function makeIcon(size, filename) {
+function writePng(rgb, size, filename) {
   fs.mkdirSync(ICONS_DIR, { recursive: true });
-  const outPath = path.join(ICONS_DIR, filename);
-  const raw = Buffer.alloc((size * 4 + 1) * size);
-  const s = size / 192;
-  const pts = [
-    [40, 106],
-    [64, 106],
-    [78, 70],
-    [96, 128],
-    [114, 86],
-    [128, 106],
-    [152, 106],
-  ].map(([x, y]) => [x * s, y * s]);
-  const stroke = 6.2 * s;
-  const dotX = 144 * s;
-  const dotY = 52 * s;
-  const dotR = 11 * s;
+  const stride = size * 3;
+  const filtered = Buffer.alloc((stride + 1) * size);
 
   for (let y = 0; y < size; y++) {
-    const row = y * (size * 4 + 1);
-    raw[row] = 0;
-    for (let x = 0; x < size; x++) {
-      const g = (x + y) / (2 * size);
-      let r = Math.round(22 * (1 - g) + 10 * g);
-      let gr = Math.round(29 * (1 - g) + 13 * g);
-      let b = Math.round(46 * (1 - g) + 20 * g);
-
-      const pad = 12 * s;
-      const onBorder =
-        ((Math.abs(x - pad) < 1.8 * s || Math.abs(x - (size - pad)) < 1.8 * s) &&
-          y >= pad &&
-          y <= size - pad) ||
-        ((Math.abs(y - pad) < 1.8 * s || Math.abs(y - (size - pad)) < 1.8 * s) &&
-          x >= pad &&
-          x <= size - pad);
-
-      if (onBorder) {
-        r = Math.round(r * 0.72 + 198 * 0.28);
-        gr = Math.round(gr * 0.72 + 244 * 0.28);
-        b = Math.round(b * 0.72 + 50 * 0.28);
-      }
-
-      let dMin = 9999;
-      for (let i = 0; i < pts.length - 1; i++) {
-        dMin = Math.min(dMin, distToSeg(x, y, pts[i][0], pts[i][1], pts[i + 1][0], pts[i + 1][1]));
-      }
-      const dDot = Math.hypot(x - dotX, y - dotY) - dotR;
-      const dShape = Math.min(dMin - stroke, dDot);
-
-      if (dShape < 1.2) {
-        const alpha = Math.max(0, Math.min(1, 0.5 - dShape / 1.4));
-        r = Math.round(r * (1 - alpha) + 198 * alpha);
-        gr = Math.round(gr * (1 - alpha) + 244 * alpha);
-        b = Math.round(b * (1 - alpha) + 50 * alpha);
-      }
-
-      const p = row + 1 + x * 4;
-      raw[p] = r;
-      raw[p + 1] = gr;
-      raw[p + 2] = b;
-      raw[p + 3] = 255;
+    const fRow = y * (stride + 1);
+    filtered[fRow] = 4; // Paeth filter
+    for (let i = 0; i < stride; i++) {
+      const xByte = rgb[y * stride + i];
+      const a = i >= 3 ? rgb[y * stride + i - 3] : 0;
+      const b = y > 0 ? rgb[(y - 1) * stride + i] : 0;
+      const c = y > 0 && i >= 3 ? rgb[(y - 1) * stride + i - 3] : 0;
+      filtered[fRow + 1 + i] = (xByte - paeth(a, b, c)) & 0xff;
     }
   }
 
@@ -100,18 +100,22 @@ function makeIcon(size, filename) {
   ihdr.writeUInt32BE(size, 0);
   ihdr.writeUInt32BE(size, 4);
   ihdr[8] = 8;
-  ihdr[9] = 6;
+  ihdr[9] = 2; // 8-bit Truecolor RGB
+
   const sig = Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]);
   const png = Buffer.concat([
     sig,
     chunk('IHDR', ihdr),
-    chunk('IDAT', zlib.deflateSync(raw)),
+    chunk('IDAT', zlib.deflateSync(filtered, { level: 9 })),
     chunk('IEND', Buffer.alloc(0)),
   ]);
-  fs.writeFileSync(outPath, png);
+
+  fs.writeFileSync(path.join(ICONS_DIR, filename), png);
 }
 
-makeIcon(180, 'apple-touch-icon.png');
-makeIcon(192, 'icon-192.png');
-makeIcon(512, 'icon-512.png');
-console.log('Generated iOS & PWA PNG icons in public/icons/');
+const masterRgb = loadMasterRgb();
+writePng(resizeBilinear(masterRgb, SRC_SIZE, 32), 32, 'favicon-32.png');
+writePng(resizeBilinear(masterRgb, SRC_SIZE, 180), 180, 'apple-touch-icon.png');
+writePng(resizeBilinear(masterRgb, SRC_SIZE, 192), 192, 'icon-192.png');
+writePng(resizeBilinear(masterRgb, SRC_SIZE, 512), 512, 'icon-512.png');
+console.log('Generated FitScience VN 3D PNG icons (32, 180, 192, 512) in public/icons/');
